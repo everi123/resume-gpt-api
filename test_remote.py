@@ -34,8 +34,9 @@ def test_remote_api(service_url):
             print(f"Body: {response.text}")
 
 if __name__ == "__main__":
-    if len(sys.argv) < 2:
-        print("Usage: python test_remote.py <YOUR_RENDER_URL>")
-        print("Example: python test_remote.py https://resumegpt-api.onrender.com")
-    else:
-        test_remote_api(sys.argv[1])
+    url = "https://resume-gpt-api.onrender.com"
+    if len(sys.argv) > 1:
+        url = sys.argv[1]
+    
+    print(f"Testing API at: {url}")
+    test_remote_api(url)

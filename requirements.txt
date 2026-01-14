@@ -8,4 +8,5 @@ pydantic-settings
 langchain-community
 langchain-groq
 langchain
+langchain-text-splitters
 scikit-learn
