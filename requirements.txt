@@ -1,0 +1,11 @@
+fastapi
+uvicorn
+faiss-cpu
+groq
+pypdf
+python-dotenv
+pydantic-settings
+langchain-community
+langchain-groq
+langchain
+scikit-learn
